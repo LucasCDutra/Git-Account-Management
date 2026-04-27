@@ -72,7 +72,3 @@ lib/
 
 - Se voce mudar DI, repositorios ou assinaturas de classes e der erro no Hot Reload,
   prefira **Hot Restart**.
-
-## Plano de acao
-
-O planejamento detalhado da implementacao esta em `docs/plano_de_acao.md`.
